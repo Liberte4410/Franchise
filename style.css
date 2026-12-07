@@ -394,11 +394,12 @@ body {
 }
 
 .hero-eyebrow {
-  width: max-content;
+  width: 83%;
   max-width: 100%;
   margin: 0 0 clamp(12px, 1.08vw, 18px);
   padding-bottom: 0;
   position: relative;
+  text-align: center;
   font-size: clamp(22px, 2.26vw, 38px);
   font-weight: 900;
   letter-spacing: -.045em;
@@ -648,7 +649,7 @@ body {
   .hero-waves { height: 70%; width: 200%; left: -45%; }
   .franchise-hero__inner { display: flex; flex-direction: column; width: 92%; max-width: 720px; min-height: 0; padding: 24px 0 30px; }
   .hero-intro { text-align: center; }
-  .hero-eyebrow { margin: 0 auto 18px; font-size: min(4.1vw, 32px); letter-spacing: -.04em; padding-bottom: .22em; }
+  .hero-eyebrow { width: max-content; margin: 0 auto 18px; font-size: min(4.1vw, 32px); letter-spacing: -.04em; padding-bottom: .22em; }
   .hero-recruitment { width: max-content; max-width: 100%; margin: 0 auto 10px; padding: .2em 1.15em .3em; font-size: min(4.6vw, 36px); min-height: 1.8em; }
   .hero-title { font-size: min(9.85vw, 77px); letter-spacing: -.08em; line-height: 1.18; }
   .hero-title span { margin: 0 auto; }
@@ -998,17 +999,17 @@ body { font-family: 'Noto Sans JP', 'Zen Kaku Gothic New', sans-serif; }
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  flex-wrap: wrap;
-  gap: .5em .65em;
+  gap: .55em;
   max-width: 100%;
   margin: 14px auto 0;
-  padding: .48em 1.25em;
+  padding: .46em 1.25em;
   border: 1.5px solid #2b6e99;
   border-radius: 999px;
   background: linear-gradient(115deg, #ffffff 0%, #edf7fc 100%);
   box-shadow: 0 6px 18px rgba(24, 62, 93, .09);
   font-size: clamp(14px, 1.3vw, 20px);
   line-height: 1.4;
+  white-space: nowrap;
 }
 
 .hero-zero-cost::before,
@@ -1049,14 +1050,6 @@ body { font-family: 'Noto Sans JP', 'Zen Kaku Gothic New', sans-serif; }
   flex-shrink: 0;
 }
 
-.hero-zero-cost__body {
-  display: inline-flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: .15em .45em;
-}
-
 .hero-zero-cost strong {
   color: #183e5d;
   font-size: 1.08em;
@@ -1066,37 +1059,24 @@ body { font-family: 'Noto Sans JP', 'Zen Kaku Gothic New', sans-serif; }
   padding: 0 .1em;
 }
 
-.hero-zero-cost__note {
-  color: #4a667c;
-  font-size: .72em;
-  font-weight: 700;
-  white-space: nowrap;
-}
-
 @media (max-width: 1023px) {
   .hero-zero-cost {
     margin-top: 14px;
-    padding: .5em 1.15em;
+    padding: .48em 1.2em;
     font-size: min(3.4vw, 22px);
   }
 }
 
 @media (max-width: 600px) {
   .hero-zero-cost {
-    display: flex;
-    width: 100%;
     margin-top: 12px;
-    padding: 9px 12px;
-    border-radius: 12px;
-    gap: 6px 8px;
-    font-size: clamp(13px, 3.65vw, 17px);
+    padding: 8px 18px;
+    gap: 8px;
+    font-size: clamp(14px, 3.85vw, 18px);
   }
   .hero-zero-cost__badge {
     font-size: .75em;
-    padding: .14em .6em;
-  }
-  .hero-zero-cost__note {
-    font-size: .72em;
+    padding: .14em .62em;
   }
   .hero-support {
     margin: 14px 0 12px;
