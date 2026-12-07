@@ -262,6 +262,7 @@ button, summary, [role="button"], #floating-cta,
  .lp-eyebrow { font-size:12px; margin-bottom:10px; letter-spacing:.12em; }
  .lp-section h3 { font-size:22px; }
  .lp-section .lp-note { font-size:14px; line-height:1.85; }
+ .lp-section .lp-container > .lp-note { padding-inline:18px; }
  .lp-pc-br { display:none; }
  .lp-needs-grid { grid-template-columns:1fr; gap:0; }
  .lp-need { display:grid; grid-template-columns:55px minmax(0,1fr); column-gap:20px; row-gap:10px; text-align:left; padding:22px 10px; }
@@ -391,6 +392,7 @@ button, summary, [role="button"], #floating-cta,
  .lp-reason-card h3 { margin:0; }
 }
 @media (max-width:359px) {
+ .lp-section .lp-container > .lp-note { padding-inline:14px; }
  .lp-support-list { grid-template-columns:1fr; }
  .lp-support-list li { flex-direction:row; justify-content:flex-start; align-items:center; min-height:64px; }
  .lp-support-title { grid-template-columns:1fr; }
