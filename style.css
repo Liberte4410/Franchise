@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    Liberté（リベルテ）FC募集LP - カスタムスタイルシート (集客インパクト強化版)
    ========================================================================== */
 
@@ -991,3 +991,115 @@ body { font-family: 'Noto Sans JP', 'Zen Kaku Gothic New', sans-serif; }
   .hero-fact dd { font-size: 5.2vw; }
   .hero-fact--style dd { font-size: 4.2vw; height: 1.734em; }
 }
+
+/* --- ファーストビュー：初期費用ゼロ可能ハイライト --- */
+.hero-zero-cost {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .5em .65em;
+  max-width: 100%;
+  margin: 14px auto 0;
+  padding: .48em 1.25em;
+  border: 1.5px solid #2b6e99;
+  border-radius: 999px;
+  background: linear-gradient(115deg, #ffffff 0%, #edf7fc 100%);
+  box-shadow: 0 6px 18px rgba(24, 62, 93, .09);
+  font-size: clamp(14px, 1.3vw, 20px);
+  line-height: 1.4;
+}
+
+.hero-zero-cost::before,
+.hero-zero-cost::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%) rotate(45deg);
+  pointer-events: none;
+}
+
+.hero-zero-cost::before {
+  top: -6.5px;
+  width: 11px;
+  height: 11px;
+  background: #2b6e99;
+}
+
+.hero-zero-cost::after {
+  top: -4.5px;
+  width: 11px;
+  height: 11px;
+  background: #f6fbfe;
+}
+
+.hero-zero-cost__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: .16em .68em;
+  border-radius: 999px;
+  background: linear-gradient(115deg, #193e5e, #2b678f);
+  color: #fff;
+  font-size: .74em;
+  font-weight: 900;
+  letter-spacing: .06em;
+  line-height: 1.4;
+  flex-shrink: 0;
+}
+
+.hero-zero-cost__body {
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .15em .45em;
+}
+
+.hero-zero-cost strong {
+  color: #183e5d;
+  font-size: 1.08em;
+  font-weight: 900;
+  letter-spacing: -.01em;
+  background: linear-gradient(transparent 68%, #cbe9f7 68%);
+  padding: 0 .1em;
+}
+
+.hero-zero-cost__note {
+  color: #4a667c;
+  font-size: .72em;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+@media (max-width: 1023px) {
+  .hero-zero-cost {
+    margin-top: 14px;
+    padding: .5em 1.15em;
+    font-size: min(3.4vw, 22px);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-zero-cost {
+    display: flex;
+    width: 100%;
+    margin-top: 12px;
+    padding: 9px 12px;
+    border-radius: 12px;
+    gap: 6px 8px;
+    font-size: clamp(13px, 3.65vw, 17px);
+  }
+  .hero-zero-cost__badge {
+    font-size: .75em;
+    padding: .14em .6em;
+  }
+  .hero-zero-cost__note {
+    font-size: .72em;
+  }
+  .hero-support {
+    margin: 14px 0 12px;
+  }
+}
+
