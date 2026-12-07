@@ -397,7 +397,7 @@ body {
   width: 83%;
   max-width: 100%;
   margin: 0 0 clamp(12px, 1.08vw, 18px);
-  padding-bottom: 0;
+  padding: 0 0 0 .55em;
   position: relative;
   text-align: center;
   font-size: clamp(26px, 2.95vw, 48px);
@@ -405,6 +405,7 @@ body {
   letter-spacing: -.045em;
   line-height: 1.25;
   white-space: nowrap;
+  box-sizing: border-box;
 }
 
 .hero-space {
@@ -649,7 +650,7 @@ body {
   .hero-waves { height: 70%; width: 200%; left: -45%; }
   .franchise-hero__inner { display: flex; flex-direction: column; width: 92%; max-width: 720px; min-height: 0; padding: 24px 0 30px; }
   .hero-intro { text-align: center; }
-  .hero-eyebrow { width: max-content; margin: 0 auto 18px; font-size: min(6.8vw, 44px); letter-spacing: -.045em; padding-bottom: .16em; }
+  .hero-eyebrow { width: 100%; margin: 0 auto 18px; padding: 0 0 .16em .6em; font-size: min(6.8vw, 44px); letter-spacing: -.045em; }
   .hero-recruitment { width: max-content; max-width: 100%; margin: 0 auto 10px; padding: .2em 1.15em .3em; font-size: min(4.6vw, 36px); min-height: 1.8em; }
   .hero-title { font-size: min(9.85vw, 77px); letter-spacing: -.08em; line-height: 1.18; }
   .hero-title span { margin: 0 auto; }
